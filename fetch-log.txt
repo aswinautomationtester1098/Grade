@@ -1,0 +1,97 @@
+[qa] feed returned 24
+[qa] feed returned 23
+[qa] feed returned 6
+[qa] relevance filter kept 37 of 53
+[qa] 6 items
+[qablogs] feed returned 25
+[qablogs] feed returned 15
+[qablogs] feed returned 10
+[qablogs] feed returned 10
+[qablogs] feed returned 12
+[qablogs] feed returned 20
+[qablogs] 5 items
+[tools] feed returned 10
+[tools] feed returned 10
+[tools] feed returned 10
+[tools] feed returned 10
+[tools] feed returned 10
+[tools] feed returned 10
+[tools] feed returned 10
+[tools] feed returned 10
+[tools] feed returned 10
+[tools] 4 items
+[tech] feed returned 67
+[tech] 5 items
+[uae] feed returned 0
+[uae] feed returned 53
+[uae] 5 items
+[india] feed returned 70
+[india] feed returned 100
+[india] 5 items
+[f_dev] feed returned 100
+[f_dev] feed returned 31
+[f_dev] 6 items
+[f_data] feed returned 100
+[f_data] feed returned 100
+[f_data] 6 items
+[f_product] feed returned 100
+[f_product] 6 items
+[f_design] feed returned 100
+[f_design] 6 items
+[f_marketing] feed returned 100
+[f_marketing] 6 items
+[f_voices] feed returned 30
+[f_voices] feed returned 40
+[f_voices] feed returned 20
+[f_voices] feed returned 10
+[f_voices] feed returned 12
+[f_voices] 10 items
+[us] feed returned 42
+[us] feed returned 100
+[us] 5 items
+[uk] feed returned 70
+[uk] feed returned 100
+[uk] 5 items
+[ca] feed returned 70
+[ca] feed returned 100
+[ca] 5 items
+[au] feed returned 70
+[au] feed returned 49
+[au] 5 items
+[saudi] feed returned 0
+[saudi] feed returned 59
+[saudi] 5 items
+[pk] feed returned 54
+[pk] feed returned 100
+[pk] 5 items
+[world] feed returned 57
+[world] 5 items
+[uaeindia] feed returned 56
+[uaeindia] 3 items
+Wrote 108 items for 2026-12-05
+jobicy machine learning failed: URL can't contain control characters. '/api/v2/remote-jobs?count=50&tag=machine learning' (found at least ' ')
+jobicy project manager failed: URL can't contain control characters. '/api/v2/remote-jobs?count=50&tag=project manager' (found at least ' ')
+jooble: skipped (add the free JOOBLE_API_KEY secret for UAE office jobs)
+jooble: kept 0 | dropped {'no field': 0, 'not software': 0, 'intern': 0, 'too old': 0, 'duplicate': 0}
+remotive raw: 272
+remotive: kept 7 | dropped {'no field': 9, 'not software': 0, 'intern': 0, 'too old': 0, 'duplicate': 0}
+himalayas raw: 220
+himalayas: kept 140 | dropped {'no field': 24, 'not software': 4, 'intern': 3, 'too old': 32, 'duplicate': 17}
+jobicy raw: 335
+jobicy: kept 172 | dropped {'no field': 163, 'not software': 0, 'intern': 0, 'too old': 0, 'duplicate': 0}
+arbeitnow raw: 1500
+arbeitnow: kept 551 | dropped {'no field': 891, 'not software': 2, 'intern': 19, 'too old': 0, 'duplicate': 37}
+remoteok raw: 99
+remoteok: kept 52 | dropped {'no field': 45, 'not software': 0, 'intern': 0, 'too old': 0, 'duplicate': 2}
+workingnomads raw: 37
+workingnomads: kept 22 | dropped {'no field': 9, 'not software': 3, 'intern': 0, 'too old': 0, 'duplicate': 3}
+weworkremotely raw: 100
+weworkremotely: kept 46 | dropped {'no field': 51, 'not software': 0, 'intern': 0, 'too old': 0, 'duplicate': 3}
+field qa: 88 jobs
+field dev: 150 jobs
+field data: 114 jobs
+field product: 74 jobs
+field design: 60 jobs
+field marketing: 120 jobs
+Wrote 606 jobs
+companies: 380 written, 90 with summary, 215 with news
