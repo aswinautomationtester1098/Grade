@@ -1,0 +1,876 @@
+{
+ "date": "2026-12-19",
+ "generated": "2026-12-19T06:36:09.126918+00:00",
+ "tz": "Asia/Dubai",
+ "sections": [
+  {
+   "id": "qa",
+   "title": "QA & Testing",
+   "items": [
+    {
+     "t": "Microexcel - Enterprise Software Integration",
+     "s": "",
+     "src": "yespress.io",
+     "u": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBOVUdrTTN4N05FQVRiaDBoWWJpVEptRFhUUUlMbC1LdzVYVTJFLWpDT3dBaXlrcVVabXdqb1dEVEZoR0hz?oc=5",
+     "ts": "2026-12-19T02:22:36+00:00"
+    },
+    {
+     "t": "Business Bank Account for a QA Testing Company: USD Rails (2026)",
+     "s": "",
+     "src": "OneSafe",
+     "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrVk1PU1pCSFBEaXNrZHRRbndiU0hOdHZ1RGl3ckMzcHV1OHdZQnlxODkwZFE1b2JOX1JPTmc4d3lMaUpSNEJEbHlTdVo5bk1ja1I5T1c4aDhqOWhhWUdLYXduRm1MZjF2Z21BZm91YWp4SDZQeW8zZExEaWc?oc=5",
+     "ts": "2026-12-19T00:53:05+00:00"
+    },
+    {
+     "t": "Open-weight models as good as frontier LLMs for diagnosing outages",
+     "s": "",
+     "src": "The Register",
+     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdlFHNDROVTIxNWFlcHE4RHNPN19YMldZck0yOTJRdG92b043ZFZyQjR4eVVBaHlVQi1LTXpBWVl2aV94Rkhpcm01VGpMN0hYUGxWelFKaERzVnpfMjU4YmI2YnZtWWlCRHlSRUlRWHZkVml0QUpnX1Z1ZU5PTVo1RGFpVWVYTUFCLWtwZHpQT0FnLVJ2NEF1WW1YOXNzbzRZNjBBOVBLdlRPQUQ4cVRCdVFud1RUXzRkTjlZcmlWWlo?oc=5",
+     "ts": "2026-12-18T20:47:01+00:00"
+    },
+    {
+     "t": "Microsoft explains what caused weekend Azure outage",
+     "s": "",
+     "src": "Mashable",
+     "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2VE51R0RLWGNfenJ2TzhvNzVJUzk4N0l1WC1xLUl0bUdIWDBzZFRKdTBscWdJZGM3ZUd0Rzl3S1psQzY0VG8tVUZGX0F1bjA1UERBc0Zqa3RJTElCWlFNXzJJbVhjcDZzdC1IQU9SUHhGemxB?oc=5",
+     "ts": "2026-12-18T20:30:54+00:00"
+    },
+    {
+     "t": "Cloudflare and RIPE NCC trace invalid BGP routes from November RPKI outage",
+     "s": "",
+     "src": "MLQ.ai",
+     "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVDdIV0dKMXRCOUk3V1NsSmVJNWIzdWVkVzNUVUJ6S1Nzc0ZyNUxkTDBGWHZmTlNYN0pEaHU1M3U2R1NrT0xWSzBOejczS2FSU1RLeEdWd3lPUnFPb1NiNlRvUm9iUEtKb0lhNWpXY19kcDBxUWN3UmRkMkFORlNvTUxwRlRsa1Q1N2U3R09TWFEtVUNCb2tjTTNvbjMyaGRVVkk0WDlIMmdzTFJGdkF2Wnd1bmR6MFppLWc?oc=5",
+     "ts": "2026-12-18T17:31:04+00:00"
+    },
+    {
+     "t": "Schwab Restores Thinkorswim Access After Two Day Outage",
+     "s": "",
+     "src": "Peradaban.id",
+     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80dkx3Rjl3RWczUFVGdk9waDhSU0VQajluMmhhcWJ4M2RnOUlfeFNSNzc2Sno0QUpYa21lczJrNTVObEdOandrdmZGemF3STVEZ2VlRHc4emlzcmFFR3dSMngwRWxhSnpmYWFwQWRB?oc=5",
+     "ts": "2026-12-18T07:21:16+00:00"
+    }
+   ]
+  },
+  {
+   "id": "qablogs",
+   "title": "QA Reads",
+   "items": [
+    {
+     "t": "The Proof Gap: The State of Test Automation 2027",
+     "s": "Explore TestGuild’s 2027 test automation survey: AI adoption, Playwright selections, maintenance, budgets and the evidence behind AI-generated tests.",
+     "src": "Test Guild - Automation Testing Tools Community",
+     "u": "https://testguild.com/state-of-test-automation-2027/",
+     "ts": "2026-12-16T22:57:52+00:00"
+    },
+    {
+     "t": "Playwright MCP vs AI Testing Agents: The Runner Is Only the Hands with Dan Belcher",
+     "s": "About This Episode: This episode is sponsored by mabl. ▶ TRY mabl FREE FOR 14 DAYS: testgld.link/FreeTrail If an AI […]",
+     "src": "Test Guild - Automation Testing Tools Community",
+     "u": "https://testguild.com/podcast/a616-dan/",
+     "ts": "2026-12-15T19:21:32+00:00"
+    },
+    {
+     "t": "Cypress Ambassador Spotlight: Roland Golla",
+     "s": "The Ambassador Spotlight series puts the Cypress community's most generous members in the spotlight. Cypress Ambassadors are testers, developers, and educators who help others write better tests, whether on a conference ",
+     "src": "Cypress Blog",
+     "u": "https://www.cypress.io/blog/cypress-ambassador-spotlight-roland-golla/",
+     "ts": "2026-12-10T17:12:41+00:00"
+    },
+    {
+     "t": "Build effective systems with Cypress Cloud",
+     "s": "Cypress Cloud now gives you what you need to automate around your test runs, from completing runs programmatically to re-running only the tests that failed last time. Learn eight small systems you can build on top of it,",
+     "src": "Cypress Blog",
+     "u": "https://www.cypress.io/blog/build-effective-systems-with-cypress-cloud/",
+     "ts": "2026-12-08T15:17:00+00:00"
+    },
+    {
+     "t": "2026 in Reflection: A Year of Building Customer Success at Applitools",
+     "s": "At the start of 2026, Applitools Customer Success set out to measure itself by customer outcomes. CCO Kunal Rao reflects on a year of building shared accountability—from Joint Success Plans and Industry Playbooks to AI-s",
+     "src": "Test Smarter with Applitools | The Blog for Intelligent Test",
+     "u": "https://applitools.com/blog/2026-customer-success-year-in-reflection/",
+     "ts": "2026-12-07T13:51:33+00:00"
+    }
+   ]
+  },
+  {
+   "id": "tools",
+   "title": "QA Tool Releases",
+   "items": [
+    {
+     "t": "selenium Nightly",
+     "s": "",
+     "src": "selenium",
+     "u": "https://github.com/SeleniumHQ/selenium/releases/tag/nightly",
+     "ts": "2026-12-19T00:15:11+00:00"
+    },
+    {
+     "t": "cypress v16.6.0",
+     "s": "",
+     "src": "cypress",
+     "u": "https://github.com/cypress-io/cypress/releases/tag/v16.6.0",
+     "ts": "2026-12-15T17:25:57+00:00"
+    },
+    {
+     "t": "appium@4.1.0",
+     "s": "",
+     "src": "appium",
+     "u": "https://github.com/appium/appium/releases/tag/appium%404.1.0",
+     "ts": "2026-12-09T10:53:41+00:00"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "Tech & AI",
+   "items": [
+    {
+     "t": "iOS 27.4 reveals new features coming to iPhone Duo, Siri AI, more",
+     "s": "",
+     "src": "9to5Mac",
+     "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdVd0T2hidU15UnJ0ekNoX3ZpMTN6ejZyQVlPalUydkZNbTZpeC1BLTRWU2dOeXJ0VmlsSjFDaEV1NDJXS05mN011V05oSEFVSFJaZ25zdEZYYWk2dGQzZ1ZfSkY2WVdSdHI3NFd2SnFoNjdEQ3BiQS1ZbmpZcVNEQURyQzM2RV9UYU1WZlB1dVpidGNEZUxpeFVpbw?oc=5",
+     "ts": "2026-12-18T18:23:00+00:00"
+    },
+    {
+     "t": "ChatGPT’s Skydive voice control is now on Windows",
+     "s": "",
+     "src": "The Verge",
+     "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRmRUVENZQ2RoQjkxTzEyM2JFWHRSbVpDSjB2UUR0S1AwQmFwekFqSi1WemRoblNSbktNaWNyckVST3UxU1BWdWRDR3hNNzZ5UWszSFhvNDA4cVlLYzFEVC03MGpIUFdZTXdLOEZGLTBDa3BaU0NKZm1zUmRhX2JNZUdZSHJycUtHcUhsczk1Tm1UQmRzM2hlZG82YjZTZ2dYRm9TR2ZMVQ?oc=5",
+     "ts": "2026-12-18T23:04:08+00:00"
+    },
+    {
+     "t": "Googlebook just got a massive desktop app upgrade with the new Apps Lab preview",
+     "s": "",
+     "src": "Chrome Unboxed",
+     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcHlpcFRSRkRLcGU2akh4V0Q0Q0d2bFBkWm9iM3hIY2ltdldwMmZZcjJwMmVza1RyMjJ4U2tETE5KaDhlZ2xRTjdjYXctYl83TzZhazJEczBheURIbDl4Ykpnc2ZiMmJ2TkYxaTVjTGh4QzVfY2JVWkpyWTZYNnlKMEhKdTN0VXlYVTF2Tm5OMFFQMzd0aHR1RnRINF8xX2JpME1aSnpKWnpUUQ?oc=5",
+     "ts": "2026-12-17T23:31:07+00:00"
+    },
+    {
+     "t": "Hisense promises 'biggest leap in color since BT.2020 was published'",
+     "s": "",
+     "src": "FlatpanelsHD",
+     "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9KVTFSNmZBMDJ2Q2g5VHFIMWQtbkhwLXN4X2w1c2NmemRsRmtFZDhtUDgwdi1fOTlyZlJvNHVOWmJWWTVPR3AzTDl5dldPb1JfRDR6UFlhejlhVGt3N0JoZ3Q0RExvaUlDMG9Xb3ZjZkpuYTlUd1c2VFNB?oc=5",
+     "ts": "2026-12-18T10:50:46+00:00"
+    },
+    {
+     "t": "Watch Astartes II on Warhammer TV right now",
+     "s": "",
+     "src": "Warhammer Community",
+     "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbjgzNXRBbWp3Uk9IemR5ZDZvamhjTVhpS05mSWNPSG1DRTloWUVDTHhROUNZODVoeGhqNnRmeHhwNjJwd3FyUDVjMG5sa1VWQXJxWExSTk9GOVJwelR6eHkxNncxQ3l0MzJWaEdleEZidUNFUXhxUzMyQVdsY1ZwYTFTYllHTlJPS1RXOGJteXhYVUI4YktuOUQzYTJYWFY0UWlzRWZ6MA?oc=5",
+     "ts": "2026-12-18T18:57:17+00:00"
+    }
+   ]
+  },
+  {
+   "id": "uae",
+   "title": "UAE",
+   "items": [
+    {
+     "t": "UAE appoints envoy to Somaliland as Israel includes it on tourist visa list",
+     "s": "",
+     "src": "Middle East Eye",
+     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPakR2dmVtRDJNcFczVV9vVHVWZmdRT25uay1rT1pTbnl0UkNadGotalpZSm5ZSnMyc1BpVEcxMVlmY0w3SUw0ZHNPVG52dXF5RjBqNFN0YW13TjQ0STNHOXQ3bHd2RFdydDdlVXV3VlM0bVNYTi11T0themRVWHJLVlJUTkVUR3FtbWhjUURESXpYY09zUXhnNXBlbWg0X0FqWF9r?oc=5",
+     "ts": "2026-12-18T15:07:00+00:00"
+    },
+    {
+     "t": "Extending DIFC and ADGM legislation to non-financial free zones: The introduction of uncommon common law",
+     "s": "",
+     "src": "White & Case LLP",
+     "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPLWFaeGRMVEJZOHpzX2VoRXZldkVYVFNMdW5URW9LbHNvZ3p5UnBiWmpxc2JvWmJ0SWJfSHo0bVNYdHVNbFdvR0NCa0htankwd2R6OW1qN3VZVEtmLXA4dkVSSk1UX0xJZGNJVUtDQkt5MFdPajJzampGUDNSNXlNQWxQa3N4WlhCWVk4N0g4R3ljYjc3Z2pDcjVvU1NKaTQ2WDcybFBlWHctYnk2Z0ZmdHhZUUtnS1ZWTGQwNGJ0RQ?oc=5",
+     "ts": "2026-12-18T09:51:50+00:00"
+    },
+    {
+     "t": "Despite warnings from China and Saudi Arabia, UAE sends envoy to breakaway territory as Somaliland gains Israeli tourist visas and U.S.-backed Somalia hits back",
+     "s": "",
+     "src": "Business Insider Africa",
+     "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbkkyblEtZ3FhYmduZ3ZDX0hxZDNfZVFZeENKMk5zNnQxODFFM09wM3FodmNYcHBWN0tnazVULTNMaWZzQUlFdElXbWFrTHp5TmxLVC1MdmNsMlRJaUUySXBKMGJ2bWVsZnQ5WWV6UFRPbWhtdERDVVk3SGtaVndxWlRpczVWSXExa3ZVVUM4V0M5OWhwNkRvT2JLWjI4SEZBR2tRZzRNNjQzbEVlM3hjb2tKM1MtcGZBTGtWeThQNHFNcGl3WjhyUjF5TkJ3YU5GeUZsb3hsWmU?oc=5",
+     "ts": "2026-12-18T19:58:14+00:00"
+    },
+    {
+     "t": "UAE targets top 10 global space economy ranking by 2031",
+     "s": "",
+     "src": "Fast Company Middle East",
+     "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNlplTnBfc3RQNTNsZkdVTENmVDZKNGszemExNW1QaUI4Q2ZjTDluLXBvRWVEYmNmOE15b2M2SVl2M1F2Q2dDV3ZaOXF3clJEXy10Y1cwblY3UXZ1MzRGUVBWT0pzem9zeWdqNXZPMDF6QzNIZjBCeVRUNUxKazBBX191VXREVVBCT29NLVdiV1k?oc=5",
+     "ts": "2026-12-18T13:07:48+00:00"
+    },
+    {
+     "t": "UAE sends an envoy to Somaliland as Hargeisa widens its ties",
+     "s": "",
+     "src": "Daily Voice Of Asia",
+     "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUm9EVUVfcEQtbW14UGw4V01DWVV0VmF1U19SX0ZhbE9mSGtOWF9OUDBobmhYLTNDVEU5b2wyRWlTbkZNbVFya21pQ1FCTTdYd3dtRUdVRm9HMW9rdjBTVlR1Q2Z6ZDdoTUtULXN3TV9NY0hORng4MDRXMGd1Ylhlb3pBNmxoZEg5dTl0OEU0QUJXVU5Wc2NrWTYtODY2ME0?oc=5",
+     "ts": "2026-12-19T06:00:14+00:00"
+    }
+   ]
+  },
+  {
+   "id": "india",
+   "title": "India",
+   "items": [
+    {
+     "t": "Hopes fade for survivors of India coal mine blast with 42 dead",
+     "s": "",
+     "src": "Reuters",
+     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRjM5d2pZa2EzMGx0LXdJM3BtUHpJT1A1YkpIMnU3ajNnTWFnOVdtRjVnWXBBbDc0RTRkVHFaR3dqQ21NOVZfUEZ4QkNHeE5WQlMzblVSc1NQMTZlWUJkbDZFbWhHTTN6eGdJX0NLbjdoQmxxQ083SDdBR0Vhc21pTW5xaDBmZFU4MDUxQmJoWHh1a3did3lOWGNiXzZ1T2dLUmpMVjBR?oc=5",
+     "ts": "2026-12-19T04:52:27+00:00"
+    },
+    {
+     "t": "Will detect, deport every infiltrator from country, delete their names from voter lists: Amit Shah",
+     "s": "",
+     "src": "The Hindu",
+     "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOYm02dUZFUkdISGZITmxVXzcyajBpbDA3WWpsNmw4Mlo0OFdjZzRtOU54ek1WR2JUT3QtaFdsb09hZ05qcFB6aXJHWVZmdVlhWjdkd3dNcjJ3dWF6X19hRWg3MlBpWUFybU1ienVHaWo3YUNFbHlMQTlRdzViejNUbmh0NmVBQ1l0TllMOTI2MEtySlNaTU9ya2ttUEVFR25LMm5NRGlZY1dpbVdhZVIwd0FfbmNLbEp6MVBBQkxYaGt5R29iRjBIbGFPbGpGLW50aUl6UGZyc0NsYmlKQWZDb1ZTVTB0YjVZOXc?oc=5",
+     "ts": "2026-12-19T04:19:00+00:00"
+    },
+    {
+     "t": "India's Big Role In Rs 1,050-Crore Drug Seizure. 4 Pakistanis Were On Boat",
+     "s": "",
+     "src": "NDTV",
+     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTzlYbHVFcGdZTkVkZE91a0xPV2JvNUVOWlJQUUY0MHJpQ0NUWVRzXy1kSXF4UHlhWEZJYUd5SVpXMmxPd1AyZk5lZmNUdFpmbzZrTkNkU2pGVGNaSUw1NWxON19mMV9NS3pMdnotQ3BzSExDa3ZqMVlmdEYtdXNpV3pENjkzZldXMm91d2owM1llVmNPcENnNkN0d0VmRjRJVDlGaTJBWnB3VGVnV3h3cUxlaVU?oc=5",
+     "ts": "2026-12-18T18:05:38+00:00"
+    },
+    {
+     "t": "2 mothers, 2 faiths, 1 Bengal hospital: Babies swapped at birth",
+     "s": "",
+     "src": "The Siasat Daily",
+     "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOHFPcFlyc2Q1ZnE1NzhCQmhpMl9KbnRwcG1UNXJycXRmT2pwR1JxZ3hsXzZQQlpRbHFTVmhGTGlya2llNDRIc3N3SWRqQjhlRlpONzZrNU8tNWFib2tTOEdpUVpjRzR6VjAzMkYxck1wV0ZiUHE0N05razQ4MGJHeDJndWNoRFlhZ1VkaG5pTnNINlp4UUFF0gGcAUFVX3lxTE9BSWF1cDBHclY3YVJNMGVnWkZLUFZPWUE4RDI4aG92ZGJ5WFQxdUQ0Q3MzdUdjcm9xbW9HSFVDdXFNVkxfd1IxOVh5UTU3enYyQ3lKM1R3UnphZGpsMEdHUHk1cGR5eGxiRmpRd0otU0lqM2t0dl9ma2JwZHIxZVUxZzRjNEU0WHlEMGY4ajhtREQ1VE5leE42cW9pQw?oc=5",
+     "ts": "2026-12-18T20:02:45+00:00"
+    },
+    {
+     "t": "RJD insists on waiting for Lok Sabha record before acting on MPs who allegedly voted for delimitation | India News",
+     "s": "",
+     "src": "Hindustan Times",
+     "u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOMUxzQnZRdEpHUnRCTTdYZ2QwZEwtdEpQTDBqZ0ZtanlwZ05DLW5GQjdId3NjRzcwMDJGTzJzMi12U3pBcWZnX2RiWG1fNDVyV3A3dXhVRjlJbGFPd0FOWFQwYTJoOTM4ZVRuNVgzZVhfR0UzcVFDczdpRHBoTVR0RDN5YmRXWElMOTR6cmNaZ1I1TVRxbndTUm00SGRfN2tlVzlhZUJ1Vm1abW56MmRmVlk1QXhGa3RKaVFUSVBGR1hMSThpUDRvVkZtVm1qcFJfYVFBMW1lWGxwRmM5R2tPelZKOFd1djJtbk5CN1dsYnM1Zzk5V21id3YwUTVraEU0MEc0cGM3M3NxZ9IBjwJBVV95cUxQRFozbVdicG9INnBPNDJBaldCWVEwQkdZUmhwQVZRbzdzbU1LQUR0b01KcWlJSWtKeC01TGswWDNTY2p5blU5LXktczR5LUxwYUM5SGFQZENoUGtNTjV3dWg1MEl2cFVESkt4UUlEbjdTLWV0cS1EZld2aUE5ak9xSU92dHFvUG15cXJZM21xUzJYTGdNVWd2dnRvU19BUUh0X2d0aHBTZ0Fzek01Um5WQVpPaVk1cFdNdlkwVEw3amR0SlVnMWp6RElya3RiUmNhRjg0cGM4UXIwVjJpWm0xUUdEc2VYbGt5b3BNa2liMS1HMFpoUGtHRDAxREtoRVBjN0U2MWdlX1BLOTZjbElz?oc=5",
+     "ts": "2026-12-19T03:42:51+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f_dev",
+   "title": "Software Development",
+   "items": [
+    {
+     "t": "Claude for Open Source Program: Eligibility, How to Apply and What You Get",
+     "s": "",
+     "src": "Fello AI",
+     "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uX2N4cVpqWVJ4dC1lTXpTN21ZWHZCUWd4dUZ6UFRfelU1aWJXaFJIZ1J5c1R6SGs1b241M2RHaXBndU9hLTdTbmlOT3U2U2h5VGczcTdR?oc=5",
+     "ts": "2026-12-19T06:12:23+00:00"
+    },
+    {
+     "t": "Ending \"Code Written for Humans\": Anthropic Open-Sources New Programming Language Rattle, Targeting 10x Speed Performance Over Rust",
+     "s": "",
+     "src": "36Kr",
+     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5tQVZCUTZHRFQ3eUtMUkpWeVhjM0N6VFJsRFk3cTVHbThyVnpTUDUyRFlyTnlXcUpnbUg1YTlZSkk5bnREaGpsaWVrYllDSV9Zandj?oc=5",
+     "ts": "2026-12-19T05:50:46+00:00"
+    },
+    {
+     "t": "Christmas programming begins Thursday on North TV",
+     "s": "",
+     "src": "The Sun Chronicle",
+     "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY2cyVThCOVpPenN4QVZpck9GVDI2b2pXQWt1TEZnU01yZE91Um9QM3ZxN2JrQnNJb3ItRnFXUVBCTjR6OXV5MXdPbzdpbkZyNGQtWUtlQWVDY1EteVlCREtjbERPM0JmWUxGRkQ3SGhZUGJiOEhXN3BJNWYzV3h0ZVgzVkd5VFFzUktST3BKMnVueWp5QmF0Z1dKY3BNRmxnNjdDR0JDaUoxSWpab0lGaE5ybFBSNW4yYXJZWEdtS3BzYmp2dkxHTkU1RkdjNlZ4cm9hZm85Z0QxMkU?oc=5",
+     "ts": "2026-12-19T05:15:00+00:00"
+    },
+    {
+     "t": "Open-source UnhobbleX mod brings multithreaded CPU PhysX to classic PC games, outperforming GPU acceleration in select tests",
+     "s": "",
+     "src": "TweakTown",
+     "u": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNLWVfck52NXBkcXh3YVNGWS1BRk9HQVBDM3BTV3B3RGlOdkxfejd2RFhTcG1WajhxX0FKeUZMNzRPRzROVTBVdFJqTWN3SnN2dDRSZTkzZ2F1TmpFX25aVzFuQ2FBMDlQbzUxRUpQMDZkcG41dUh2RDROVVdCWmg0eXAtXzlTWXpYS3p4MnB6OTNLRjQ4VDl6dzFLVnJILVNadHBJeklmcVBVMUgxSk9YdnFOVnRKa1hlb09vVkxjZjJJSk11S0l4akFMQ1RTdUdvXy1MRHVuS0g2UUhPSHQwNVdVMkVMa2MzYmJWLTEyelZMd2tYSWMyOFBCbEdlMHg0T0E?oc=5",
+     "ts": "2026-12-19T05:00:03+00:00"
+    },
+    {
+     "t": "Anthropic's Rattle passes 10,000 stars as a developer finds parser gaps",
+     "s": "",
+     "src": "MLQ.ai",
+     "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYlllTkxnbmtKb3NBN1F0RDFSeDdvVE5iOExuNW0zWkpMNHNOb0dEZmxCQ2p5bk5DcFFwNU5GMmFSbDd2aEdDTlVqUTFDVnRKRG5CeGU2SmJqZm5LUjZKMVlWbVZMVi14Sm5kV0VzR3hzbUVaVWlrSmRITlFITGJ1T3Utd05xbnQ2TTRCYi1GR0tpMGc?oc=5",
+     "ts": "2026-12-19T03:14:00+00:00"
+    },
+    {
+     "t": "Anthropic Just Open-Sourced Rattle Programming Language – Does It Pose a Threat to Rust?",
+     "s": "",
+     "src": "36Kr",
+     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNd2pNM3VLalNwaEpEUWxvME1sTWhBOHZOTmEtX1JOQl9qcFZack1WWGpzMnFoR1dwbUtiYnNFaEpoYjd3SngySlJxdDI1OTRGX1lR?oc=5",
+     "ts": "2026-12-19T01:40:32+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f_data",
+   "title": "Data & AI",
+   "items": [
+    {
+     "t": "Machine learning-based prediction and validation of dry sliding wear in hybrid filler-reinforced LDPE composites",
+     "s": "",
+     "src": "Nature",
+     "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wdVd5SDZ4ZVlZTXVGRllPRnBZcVkycERULWhORzB1UERGU0FUVDZyVWEycXRFWDh0enVOU1VYMHF0cDdiN09iT0U2YmdEVHY4NmFTM1RwVlNTaF9xb29j?oc=5",
+     "ts": "2026-12-19T05:51:24+00:00"
+    },
+    {
+     "t": "Eurostat: Generative AI Adoption Surges as Nearly Half of EU Residents Use the Technology",
+     "s": "",
+     "src": "اسلام تايمز",
+     "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWjg4SG0yNHJlOXpmR1k2bllpMUN2S2xQaGJRRHhpdUpLbjJCSlJjQk5sTk11WHktd0d6RlkwaEh2Q29FaHIwYnQ3bzZxSUVnWVFwdVhjazhxSzltejFZdjQ5NjIyTktESVlkbnFtd0l4YkhwdHVmam9xNU1Ebm8wYW5ZU2ZTMUNTOUVrSzNuTzJGRERXQjc3SWkxNE1rWEhQNWxPVXVvQ2VBSE1zNXU0RFZfR09nYm1lT3dWOFdTeTBJUzlGN19DYTAwdw?oc=5",
+     "ts": "2026-12-19T04:55:12+00:00"
+    },
+    {
+     "t": "Image processing and machine learning-based artificial intelligence models for leaf area prediction across eight peach genotypes",
+     "s": "",
+     "src": "Nature",
+     "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5ZzNpZldlSVdUU2dhU0N1eDNTT3hFdERlZjM3RVR4TUI0Tk83b1ozNGU5T3pBTkFTTWlFOUFGM2NpUGFpYnRvSm9sVlptZF92a2d4QTJOWDlfM1Q2TzZ3?oc=5",
+     "ts": "2026-12-19T04:38:57+00:00"
+    },
+    {
+     "t": "Snowflake (SNOW) Price Forecast: Key Breakout Could Open Path Toward $383",
+     "s": "",
+     "src": "FXEmpire",
+     "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQ1dia19HVlNNRERTSE96NG0yNGZfblVpeXJQcnhucC1pU2hBQldCaF85TUFaR2E5bUxZQmIzM01uOFRXOFlVeHJERTkzYWhISUJZSGtidzV5ZG42TDhudThiZ0FSZEtfZGtYVlZYUzR0enp0S2lPc002N3NSRkRqSDU0NzNMS2J1ZjJRQ09IM3lMbGNidVZFdXZGekZiM213YmkxWGRkYWpoaFIxdklmX0pWazJlWDNlSkJPZw?oc=5",
+     "ts": "2026-12-19T03:46:40+00:00"
+    },
+    {
+     "t": "Dragon-1.0: An AI Model for Action-Conditioned Robot Video Generation",
+     "s": "",
+     "src": "HackerNoon",
+     "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcGVNQmJzYXByWndLME81eVA4Y19CY0FBVVdOZEU1RFotVjJfVEhRTTVmRlBnN3o0VGVvaUFTemJ5OUVaWU5KVUFWWVFpUXNDZDE1aHk5VmZUTkVsSFdjX25FWi1FUmxnUlRMQ2RwaDY4V25fLU5xQVlHblF3LUo3MEpaTER3am04YlZ2cTBCNmJkbGl0?oc=5",
+     "ts": "2026-12-19T03:45:49+00:00"
+    },
+    {
+     "t": "SCV News | Caltrans Announces Potential Operation Snowflake Activation Dec. 21-22",
+     "s": "",
+     "src": "SCVNews.com",
+     "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaC1HTFZWaGZocmJocDczMWxBdFFEaTEyN05vZFFHdVZESklBMm5DYjNiclpYSVZuVHhnQWFIeGQ0eVh3R0k0Ql9saHppZTk1bjNneG85MU94d1QtZktrcW8xZmsya3kzcWJzYmFacWhIbTVHalNxMWZzWjFqclBDYzMyM3pIOVNHbm1obXhwc3gwWEhD?oc=5",
+     "ts": "2026-12-19T01:27:34+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f_product",
+   "title": "Product & Project Management",
+   "items": [
+    {
+     "t": "AI Product Management Meetup",
+     "s": "",
+     "src": "Superpower Daily",
+     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRENKLXI1UTJ5TFlQbHR4UVpWTlVqNjhNU1lHMEd2V3RBVnhybF9WMmxCbVU3eFIyb05sMm5seFdlVVBueE8wRnFYdWZ5TkptZkdTZHFLa0g3TlVNZVVsYXFQbEhaUUN0YWp5WlNFRjBpdUhIdnY5S3g5ZUQ5ZnY4TnJIR2V2RTNUNmRqQWhkSHlFZUZweENDZXJPVEY5Y1Y5a2c?oc=5",
+     "ts": "2026-12-19T05:07:50+00:00"
+    },
+    {
+     "t": "‘Small, Relevant, Agile’, CEO Jean-Francois Baril On How HMD Stands Toe-to-toe With Giants",
+     "s": "",
+     "src": "BW Businessworld",
+     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTERldHBHd3dlYllVWEswXzNLRVg5bGRJMm96OU1IS0N6YzZlendmTGs5MEMyNnFjdjlta04wQkl4Z3JBcDBxWnI2WHh3XzdmTm9UTzM5bHloRG11R3VZdEZQWm5idWlxWS1fbXpnc0ROcC1nazluLVJqcm5fbjVsQV9peF9JYXVBMUZTT3loR1B3bW1QQnlsc2JGZ1J2WWRHVDAzWEppZWo4eDZBRGdyVHRaTE5TWktuX0pleDlXVi1naTZPZ1JlZg?oc=5",
+     "ts": "2026-12-19T04:12:15+00:00"
+    },
+    {
+     "t": "From Evergrande to Agile, PAG digs deep for gold in distressed property sector",
+     "s": "",
+     "src": "South China Morning Post",
+     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX2pLbUwzaHMySTJRS1BZZm9HOEtfby16VWxqVDBVYmFiWXBvTzZ1aGRHeVltT19oU0hwc0dxNnIxaTE0cHJoUmltU0hGMTZLanV2alRTM1FNdlpxYmhGTGlJOUVDSDhrdGVCN0l5ZWxOSXVmQ2VBdGxWcURid3NNempTd0ZhejA3NmViNXNVYkxaclI4bWR5NjJaMWFOLVdhb0pNaEg2U21YVnFn0gGsAUFVX3lxTE1KbVZVRWR2c3I0aGJTbVBaVE05N0hLZzNaU1FkcGZCMC01ek9rWFFUWEloc3MxSXVQRjJ6NjFBNjN0QmxJWk96aGFWN3dPTmtOeElQcjktcTBsSHkzZFU5bEJrZTF6MkVNNFJIN2xaM2pVTjVfS1JFWXc0MjZ1U0Y1amdxVDJFemZtM0tmT3ZMdDNPWmNYb05nUEtUTk5xVzB3SVZWS0hWQ1YyOFQ?oc=5",
+     "ts": "2026-12-19T03:00:13+00:00"
+    },
+    {
+     "t": "Agile Fri 18 Dec: +10% long, no change",
+     "s": "",
+     "src": "Buttondown",
+     "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pS2FEOUJDSDIxUGFrWkRUNlQ4QlBUUENCc09xYVBZeXotNGRiNGRDZXl2YlJMbVJwbkprdzM2UV81TGw0OWpIRFNNbm9teC1uQ0VzWjRQRnJVaVVXMXl1VW1nbi1UVjExUC1mb0gzVEJKSHZBWFNZWEMzbnE?oc=5",
+     "ts": "2026-12-19T02:14:05+00:00"
+    },
+    {
+     "t": "Fuente Fuente Opus X 25th Anniversary Rare Finds Titans of Tobacco (Toro) | Agile Cigar Review",
+     "s": "",
+     "src": "Cigar Coop",
+     "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMTNPaU9vTWdwZ2U5bHBMVm9uak9Idl95Y3pwYmlPMFR1ZWxoTUFvbEh0OHVVcE1vRjRTdjBqcGVZUmcwdmRqZmZzU0dqa2gteDBBOW1XVmFGT1diblU4SVF1N3BfZkt1aUkyR3FsQ2FhN1d0RXBSSFV3clZrdjZYMGJfTHNwM0JvWTFvamJ5dnV0YU90bTZIRkdVVUNRVWlHMzZtUmNDSkt2ZVE5dWxhRFJRMGN6R1JSV2tNMzB3bTY4MWl5?oc=5",
+     "ts": "2026-12-19T01:32:49+00:00"
+    },
+    {
+     "t": "IIM Jammu holds ‘KUMBH’ project management competition",
+     "s": "",
+     "src": "Daily Excelsior",
+     "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeVlqUVp0dVFwZlI5S0o5WU5zcFAtUER4X2hLcjBaa3BKOXNBYmNzWTJpNFpvYW9MbnBpUnliSTgtN3ZZRGFaYldEMkIyT1NSekRhRDhWVnBJX29zMDZjS2w5d1dHTUdWMEdOV3NMNkVtUHBrazZhcXB0ZV9FSXdxd2hleW9iS2ZxSnM5UNIBkAFBVV95cUxOR002cFBpd0RlRTNLUW5JSGlycnRPM2JURTlCaWQ0XzM3Mmh6YkJncHJGdDByeXZWYmFIMjhUNDFaN3plMHNUVFV1cXNnWkVOWTlyWXN2RFVQY2xqVTdWdjR1ekhVcUo0TjcyXzBPWEVKZXdUUnNwbGo0RzNWWHZpVm1zZmJIRUNNUktSdlM1VlI?oc=5",
+     "ts": "2026-12-18T22:41:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f_design",
+   "title": "Design & UX",
+   "items": [
+    {
+     "t": "Figma Analyst Turns Bearish: Cites Growth Slowdown as Tailwinds Fade, AI Tools Pose Stiff Competition",
+     "s": "",
+     "src": "Benzinga",
+     "u": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOQ0N5Q0F5QUhWREk1aGJLOHB5aFdlblBHZTZRc3BveTh6YW5US1Bfb1pqa1ZHZ3RXaWNHRTBIQjlCQlB4X1Q5NGZjR1RCdTh6NGVrZWdGQld5Vk9GZ1lPWjNkSndtR0d2Y3Y4aVJTOUxRN25CVXB2NWJEUWpwLTRDUkVDQTdoY0EzMzJ6NXZVY2xVTlRPUlc3YzBjMHV4TWVEREQ1UG1ZWmVjZE9Za21ENGkxc0lnLVBlWHlSV2ViWU0zdDRIQWZQc2M0aG1rZjdvRTVJbFJPOFlRZWxnY1dBeWhvd3l0Wm5ZUFU0VkFSU3hndjlPTVNRVnVDU3d3V2F3c2c?oc=5",
+     "ts": "2026-12-18T18:15:58+00:00"
+    },
+    {
+     "t": "Figma (NYSE:FIG) Stock Price Target Cut by Wells Fargo & Company",
+     "s": "",
+     "src": "MarketBeat",
+     "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdmNMVERCZ3Jkekd0dmtQcFhlRXhmQ3ZXTDc5UHVSZkVIeE5RTXFfaXdfMXk4eUZjNjhfX1NEV180dW8ybC04YTBELWx3STh5MUxPbExpVUw4eHRNM2Y2ZUo5Rm0xX3llTzdxRDlOcFcwanZ2UVVCVHJCWml3TENrU2JoSU5Cb2ZETExTdVdTMDZacXZWV2hEQ0FxZ28yc1lLZmJ0QmEwcnpDVjljYWhTUG5hN1h6LWY2Y3dXZU9nWQ?oc=5",
+     "ts": "2026-12-18T16:10:47+00:00"
+    },
+    {
+     "t": "Integration Accelerator advances battery-free connected product design",
+     "s": "",
+     "src": "Electropages",
+     "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORjJEWEY4blV0V0lNUnRWMXkwNE5aWUlLTi1ZQnc3SUIyOWJCRkNySDI0M1kzQ2hUR01VMkNURXNnLVNnakhldE53dHhnUkZFUkotRUwxYk5NOTlSaWVNbExWbS0tV1hVMXlVV2RNNHpsbS1NX1o0SjN5dEtHalJsbFhUWXA1NXU2Ylh1Z3ZEb2FIUWxyaDZzcE5KZU5Kem1OOXM0c1hEME12dk0?oc=5",
+     "ts": "2026-12-18T15:03:28+00:00"
+    },
+    {
+     "t": "Cadence Design Systems, Inc. (CDNS) Stock Forecasts",
+     "s": "",
+     "src": "Yahoo! Finance Canada",
+     "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbzlaZlNoTVZWUFNhal9GS192cHNKREhnQ1JGRk9ZYjU2RG9KUnJyUG5RVE5DdzdwRHJ5a09xdjBiSmhQYjA1dTIyaFZ0VFlpdm4tWVRndUIwS2FaS1RQcjRIWHdzeG9XVkNmakNZZENlZVhjb2Jydzk3SmNIVWRUQ05nSTJiNlJHTmIzNzd0ZHAwSlhP?oc=5",
+     "ts": "2026-12-18T14:36:52+00:00"
+    },
+    {
+     "t": "The Tesla Cybercab is causing chaos already",
+     "s": "",
+     "src": "Creative Bloq",
+     "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc2Zod0FPNnpTT3oxRklZRmxWQ0VXQ19hbTRack9pT2dWQzlSeXJtTWtyMXRKVzhEQ0FOUm5IbkQ0QmpOVW45X0gzcl9UQmtOa25vUWhlX0hPNm5lUWxIWUdwOTJwX1dpOHlVaHR3TTMxYlZ0dUhZN0pkMzN2RFZKX0pSYw?oc=5",
+     "ts": "2026-12-18T14:00:00+00:00"
+    },
+    {
+     "t": "Asana, Figma downgraded at KeyBanc Capital",
+     "s": "",
+     "src": "TradingView",
+     "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNFhiNEhyb3dCM1NsS0Z6eWdTcUxra0tjaHFFRkdZQnRCYTQ0cUN0R1JVcGMweUpXMXRjaS1pcGl2XzIzMmliV1haVllXbFFfS29aUlZPV21tOEtjUVg1bmtaLXo1eTMtY290WlUwaEUyR3NYZGpibzcxWEZ3SmdQVUlaM0ktQ0w5aGJscW9pWE94Y0NMcElxWVo0UDFRRS1pYlZJOENLZw?oc=5",
+     "ts": "2026-12-18T13:41:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f_marketing",
+   "title": "Marketing & Sales",
+   "items": [
+    {
+     "t": "Actress Seo Yea-ji Departs for Tokyo Fan Meeting",
+     "s": "",
+     "src": "스포츠조선",
+     "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSGZmWkxxa0hnZ182d1NHVkhWY0RVcTQyc1lHM04zRVF6VnZ4ZU8zbjFMNjVscEItOXViNDIwV3FxSnZtVTNqRzZiMTJkMmtZU1FkZDJZU21XYXFFMU5vY09XNE5yOXMzMWxFc18ydFFMTC1mQmdQTm5WUUFxMFNybUdKNA?oc=5",
+     "ts": "2026-12-19T05:37:59+00:00"
+    },
+    {
+     "t": "Shin Jin-seo Advances to the Round of 16: “The Food at Shinhan Bank Blue Campus Is Really Delicious, So I’m Pleased. I’m in Good Form Thanks to It”",
+     "s": "",
+     "src": "매일경제",
+     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ETTVZUUREcXVUeHdJdFg5SFNOMzZ6ODRhZ1ZfZ25nREdSYUlfa0tWN2VVQXZqdEVoOTJER2V4a0hIZ1pQZzVBdGdmbDh2Y2o0?oc=5",
+     "ts": "2026-12-19T05:37:19+00:00"
+    },
+    {
+     "t": "“In This Lifetime”: Han Ji-min’s Prayer at a Church for 55-Year-Old Lee Seo-jin: “Please Make Him Grow Up”",
+     "s": "",
+     "src": "매일경제",
+     "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8xRVJIUVNYZWF5Vk5IeENMcjhxZEdaMDYzQTRvZlA1aldDN1M1eENrNHdHUkN3SmIyc3NoYlBtZTMwMFNBZlNJVWJoc0hfbVRUQV8yTg?oc=5",
+     "ts": "2026-12-19T04:21:26+00:00"
+    },
+    {
+     "t": "Seo Jae-duk Helps Korea Electric Power Corp. Take V-League Lead",
+     "s": "",
+     "src": "스타뉴스",
+     "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1leHdWY2JMcVJ0QnAzU2NhNlJfRzdkNlpQUWY1SXhGcGUtUDdaelNzSHRGTmpFSkV4RWZhR0huWnphdlRvNDAzeXp4dFdnNTF3NmFRRkktdlpsd2NFeXA3TUxocGcwZXdKMDlCY1duLWtsc3h1ODhEVTZn?oc=5",
+     "ts": "2026-12-19T04:05:02+00:00"
+    },
+    {
+     "t": "Kai Seo",
+     "s": "",
+     "src": "Sports Illustrated",
+     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUmJPd2xtb2thb2N4MzZCQlp4MGphdmR3T01qaXVLWUM3dEdYRE5jcWpENnllT2dWVnl3ZW1FMThwRUN1VDRIZ2VrODhQZGlzeTFEdFpnazJobTNYa0hfTFRnZi14MkNwc3JhbW1paVVGYmxlS3FFZEJnYThfZzBhX19UaFBXb2pVV2tWZi1rTG0tZkg0TzJaV1lhZkhPQlR2V3pZVnVRbVpoZEJBX0hNUm9n?oc=5",
+     "ts": "2026-12-19T03:03:01+00:00"
+    },
+    {
+     "t": "The Best Social Media Marketing Agencies: 6 Brands to Check Out in 2026",
+     "s": "",
+     "src": "Yorkshire Magazine",
+     "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObTRWRHZRVGNtVG5LRnB1ZXVBRnFaUGtoaVJBWUFsNkFZdVZuYkVTNHRvektBTVlyS3pkS0pHWE5EQXd3YzB6S0lOOWg0UW00ZzlkcDlQODA3aHEyOW5ta2t4OTNnSTEyYVBzME83SHhvTnZIc3h5cnV2YzFPLXFSdU9BOHZ5RFRN?oc=5",
+     "ts": "2026-12-19T01:57:16+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f_voices",
+   "title": "Industry voices",
+   "items": [
+    {
+     "t": "Two of these six stop the clock for your break. One will not let you stand up at all",
+     "s": "Two of these six certification bodies will stop the exam clock while you go to the toilet. Three will let you go and keep counting. One tells you to use the toilet before you check in, because once the exam starts you ar",
+     "src": "DEV Community: career",
+     "u": "https://dev.to/exametics/two-of-these-six-stop-the-clock-for-your-break-one-will-not-let-you-stand-up-at-all-1l8a",
+     "ts": "2026-12-19T06:33:32+00:00"
+    },
+    {
+     "t": "ليه بكتب بالعربي وبحكي بالإنجليزي",
+     "s": "أكتر سؤال بيتكرر عليّا: ليه بتكتبي بالعربي وانت شغالة في شركة كل شغلها بالإنجليزي؟ والسؤال ده مش عن اللغة، هو عن حاجة تانية: الناس بتفتكر إن الإنسان بيكتب بلغة واحدة، وإن التبديل ده مجهود زيادة. في الحقيقة التبديل مش مجه",
+     "src": "DEV Community: career",
+     "u": "https://dev.to/sarasamy_ai/lyh-bktb-blrby-wbhky-blnjlyzy-3j2e",
+     "ts": "2026-12-19T06:12:22+00:00"
+    },
+    {
+     "t": "Socket.IO From Fundamentals to Production: Build Scalable Real-Time Systems with Node.js",
+     "s": "Modern apps aren't limited to the traditional request-response model anymore. Users expect updates to appear right away, without refreshing the page or asking the server over and over again for new da",
+     "src": "freeCodeCamp Programming Tutorials: Python, JavaScript, Git ",
+     "u": "https://www.freecodecamp.org/news/socket-io-handbook-build-scalable-real-time-systems-with-node-js/",
+     "ts": "2026-12-18T21:54:09+00:00"
+    },
+    {
+     "t": "Build a Multi-Layered Security Architecture for Enterprise Web Apps Using ASP.NET Core",
+     "s": "In this article, you'll learn how to build a secure enterprise web application using ASP.NET Core with authentication, authorization, input validation, database security, and monitoring. I'll explain",
+     "src": "freeCodeCamp Programming Tutorials: Python, JavaScript, Git ",
+     "u": "https://www.freecodecamp.org/news/multi-layered-security-in-aspnet-core/",
+     "ts": "2026-12-18T21:52:14+00:00"
+    },
+    {
+     "t": "Prompts aren't guardrails: securing AI agents at the API layer",
+     "s": "",
+     "src": "Stack Overflow Blog",
+     "u": "https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/",
+     "ts": "2026-12-18T16:25:42+00:00"
+    },
+    {
+     "t": "Understanding evals, Part 1: Machine learning evaluation",
+     "s": "",
+     "src": "Stack Overflow Blog",
+     "u": "https://stackoverflow.blog/2026/12/18/understanding-evals-part-1-machine-learning-evaluation/",
+     "ts": "2026-12-18T15:02:28+00:00"
+    },
+    {
+     "t": "The Pulse: Why did Outlook Email go down for 24 hours?",
+     "s": "Inside Microsoft’s largest-ever outage, the lobbying-fueled war against open models, IBM HashiCorp’s biggest-ever outage & security incident, and more",
+     "src": "The Pragmatic Engineer",
+     "u": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
+     "ts": "2026-12-17T18:23:06+00:00"
+    },
+    {
+     "t": "Owning the story and outsourcing visuals to AI",
+     "s": "AI can generate your slides and videos, but it does best after you've nailed your narrative. Writing your narrative as a speech or script gives AI a tight specification to design against — the same way a voiceover or pie",
+     "src": "Martin Fowler",
+     "u": "https://martinfowler.com/articles/never-send-slides/owning-the-story.html",
+     "ts": "2026-12-17T09:36:00-05:00"
+    },
+    {
+     "t": "Building AI agents with Angie Jones",
+     "s": "Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own.",
+     "src": "The Pragmatic Engineer",
+     "u": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+     "ts": "2026-12-16T17:06:32+00:00"
+    },
+    {
+     "t": "Fragments: December 15",
+     "s": "Last week, we held another Thoughtworks Future of Software Development Retreat event, this time in Rishikesh, India. I was particularly happy to attend an event like this in India, since I haven’t heard enough Indian per",
+     "src": "Martin Fowler",
+     "u": "https://martinfowler.com/fragments/2026-12-15.html",
+     "ts": "2026-12-15T09:29:00-05:00"
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "title": "United States",
+   "items": [
+    {
+     "t": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+     "s": "",
+     "src": "BBC",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Gd1FIdlB6U2dmTDZPdXdWUnNMbXJ2SjlmcUk5MDNaYXZkUk56SGFJaXF6NTFqc1JmRjlzWTZQbHFveXFnYXl6aEcwaFJXcTZNcHdFYV9EalhzU1k?oc=5",
+     "ts": "2026-12-19T00:12:39+00:00"
+    },
+    {
+     "t": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson",
+     "s": "",
+     "src": "AP News",
+     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNV9lX3NQZFhmcF9RY1Exa1JTNGNManZvZ1FzTG9QYllNb09LZmFONDNTSnJNcEVTZ0pWY29sekFObF9oUHZtaU5FVTJmZkVKRXVFMlFsUFdIdXFmYVhCQnRCajM4eEkwS2pXNVRxMmF0cUJCb2doblNiQ01oUHJYLU1EbUpoQkU2ZXh1ZEZVN2ZkVVd0ZktPT1llX2xINXM3bm9WSENkalJzdw?oc=5",
+     "ts": "2026-12-19T03:46:00+00:00"
+    },
+    {
+     "t": "Trump presses South Korea on trade gap, troop costs at summit",
+     "s": "",
+     "src": "Reuters",
+     "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmJ2V1Nsel9BWjA2cVo5VmliaXVQcHltejFsUFpNVWtrRndsY1BFcWJlOGsxUnJ2VWZmSjR5RUVzakhVanhGR19tU2RQLXU3a3dxZnlFRGRmZFFDcmlPUW52UmxZYkhRNXQ2c0tVWTc5UWp0OE04Ukhtaml3a21RZU11Z2FGU1JxU3JwYi1mMTlXZ1J1UXNtMVB1RmRtTUhtR3RyWm9Bb3I1U3F5cmpGVDRPb3dqWV9s?oc=5",
+     "ts": "2026-12-19T05:12:23+00:00"
+    },
+    {
+     "t": "‘We are Jacky’: Mourners pay tribute to Chinese immigrant chef fatally beaten in NYC subway attack",
+     "s": "",
+     "src": "NBC News",
+     "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNckxXTDNkeFAyZHlkdmNpVzFjaUREaEtSSzdkdFBTLXA1YzkxZGg0NmZJVFRkYWJYNzQtOVh4SFVfZDg0V2EwWDdnTU5QLUk4QVNVUlNVbW1jMno0MW84OHRxSHFQa3B6VUhvMXJaRTlvRWN5OF8zVWw1bzFLQ19QWFZpWmRYTzZZNVk1Slg2T2toUk82QUVTQzFWTHIwNXBKWGF2OUIxcS1CVldUV3huTFNxWWZUWkdh?oc=5",
+     "ts": "2026-12-18T12:47:29+00:00"
+    },
+    {
+     "t": "Court orders Trump administration to reinstate billions in green grants yanked from blue states",
+     "s": "",
+     "src": "The Hill",
+     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOODBKMTlkaHFTMUZBN2hnZ1h1cnk4R0g5bTVLYkQ5ODl5LUR5Wm9ualZCWkJNVWlJc3EzM3hPUEZlbHlkUUdNS250cnZ2eXRrWUI2MmpFeFFHaVhNd2Q3UEkzOEdzQXY5RjJNcVNJQUJxak1JdXlUVEIzU2w0aF9yUjFWUjMtS1NrS2hkcXJwMTF6Zk5uOHJJUGlVejZkYU0xc3B1Nmpn0gGrAUFVX3lxTE5vY21uNmVHZ2VhMXNCNGFCVHpLMVFuN1Q2M3VpWmlWZU5rTEQyQ2hTQnI1aTdYbHRkMEY2WW53YVNuVm9ySXNqVlN4NkNJV0JXaE90MFBxYm95NDNjUVJKVjhnRHhZU0pQMXZqanU5dGZBNGhCVjdDSHZ3VlJRV0p5ZVBMZVA0UDFoZzZqb0FqMmswY1A2UUoxUFVQYUptWVJiWWJGSGx5NFRCaw?oc=5",
+     "ts": "2026-12-18T19:57:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "uk",
+   "title": "United Kingdom",
+   "items": [
+    {
+     "t": "Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
+     "s": "",
+     "src": "The Guardian",
+     "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNE96SEFNOHVnbmxFV1IzLUM2ellidFFReHh5enVrLTVOU25OTVo0b0g3bFV6bGV3U0ZtVnhqeGxnaXRuM01TX0NXZ1BmRktWTzMzeTB2eDFEV1lEZFdIMm0wUTRwRFlBSVlTejF1eG4waEM3cXBFMTRMd2RTalMwc2hsc3JOZlJyNVEwUmFxaG1JbkxwTUlnZUlkazA5MmlBVUp3dnNBQQ?oc=5",
+     "ts": "2026-12-18T17:47:00+00:00"
+    },
+    {
+     "t": "Cambridge chancellor denies misconduct towards students after university investigation",
+     "s": "",
+     "src": "BBC",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3Q29Gc2s2ME1maVcwTnNNNkFnOEJiRHJTOUlBTG5HTmtHMWVoeXRKZ3o3SEdub0tfdHhsNU1OYjEzZEM5ajF1Z1VKWjNXVEg3OWVWaE5HUHBkRTQ?oc=5",
+     "ts": "2026-12-19T03:02:12+00:00"
+    },
+    {
+     "t": "Teenagers ‘rampage’ Brent Cross Shopping Centre as stores forced to shut",
+     "s": "",
+     "src": "London Evening Standard",
+     "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNV0FrdkdxbTduOXBZV255WnJlNmlZRGR4a0pQcDU0Y0ZRVnlZYW8ydy1SMnduaU95X3FCS2M1bGNlYVl5MGpkeS1uT1padG5BUVNOUDV0U3RfaFl1TTBza3hGV0ZqcGhVT2JNNWJQRFQ3dFJGVjlZNl9FRWdfZldsZTQwbk1Sa1haU1RNZkR3?oc=5",
+     "ts": "2026-12-19T01:55:09+00:00"
+    },
+    {
+     "t": "Pro-Palestine demonstration to be held on Oxford Street on Sunday before Christmas",
+     "s": "",
+     "src": "The Independent",
+     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUi1EU29vVTBKczVfaXB6by04SzR0UVNKa0x4dUFxcE1vLWw4clJfQ0pZdlhWY2E4Q0JLRi1ld0pxaW5zZTA1ZWZiNngxd2kwZlhGT21Ybi1tdWd5ajNONFQydU1KZmlFSk16MFR6Q216X1JtM1g5cHBjR2N1ZkVRMXBJQllaM3BFOFJEVjJXLTBOeGNwU1FtQzlxRDMzMnM1N1NKZTlRV2Y?oc=5",
+     "ts": "2026-12-19T00:12:00+00:00"
+    },
+    {
+     "t": "Boy who stabbed girl in school is sentenced for attempted murder",
+     "s": "",
+     "src": "Sky News",
+     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNLUY0OXNBX19ORzMtOHNKdHVVcy1zWk1SSXRYSzNWRGpGMXUzLTNxUWlJZUZLeE9OODl1eG1WUmdSVGNtdkJVUWliU1Q3VU9oaXhkUVR1R2czTHIxOUNZMVNGLXJVZUtnQzhvMlNWOXFRblduNUpMNWdxU2Z5QUtrVXF6ejUwaW1JVkQxWDZ3N0lDcVBtRDJ0aE9VZDVUZU85YUE?oc=5",
+     "ts": "2026-12-18T14:48:45+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ca",
+   "title": "Canada",
+   "items": [
+    {
+     "t": "OpenAI wants Tumbler Ridge lawsuits moved from California to B.C.",
+     "s": "",
+     "src": "Castanet",
+     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX3hpcVdpazhUUU5tYVJHRTRKd1JLZFltOVBhczRUdGNVSE5HaVduV3VuaDNHa09MU1M5cWtuYlQwUHN1ejQ1dFBDRmg0TXNENnlZOTBjX0lxOUpyWm8zV0dPUmdyYWlJbEtfZ3AwY2M1dW9NSWx1am1INDVfQ0dYMnNYbC1hMEsyMUlSSEVKc3JaMmFjZWxlRlY1T2YwVDV4cUFYUlVsOGw?oc=5",
+     "ts": "2026-12-19T00:09:00+00:00"
+    },
+    {
+     "t": "Son accused of killing father finishes testifying at own murder trial",
+     "s": "",
+     "src": "CBC",
+     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQ2g4aS1yOVN6cUVlMnZqczZwX1BHR2dhUXA4YTlwcnpYcHQ0M3pYb2hRcXdWWXNzb3RsbkM3SE9jY2Z3Sk56bTNNU3dadXVfbWotM0g1VEswRFd1QTZ5NUQ3WVB1bkc4RUNOSXBlT2hmWXAxZjFqbzdwVWEtTV9odXdiT3VmNXBuT1NXWEt6QUFmRDRjTzFJR0piSTRPZw?oc=5",
+     "ts": "2026-12-19T04:53:37+00:00"
+    },
+    {
+     "t": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+     "s": "",
+     "src": "BBC",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KN0lsU1otN003TG1wR2dhQVMwb3Z3c1A4LXdrZFN3Qi1RRkNyNHRfMmlCTEJPVVliTWtybjYycU41dnpqRDlGMWVTS3RHTjZ1dDB1NVdrNm1rdTg?oc=5",
+     "ts": "2026-12-18T19:09:26+00:00"
+    },
+    {
+     "t": "BREAKING NEWS: Mandeep Lali out as TTC CEO",
+     "s": "",
+     "src": "CP24",
+     "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUUdwaEtiZUVfdDhiRWYzZHJpSzZYaHFFR3I5azk3R202bWVEelNvT2xyQnAyN2ROUzhqVEZ6bnVkSFUzOWlLUGpqeWdacVpmYzh4cE12YVY3TTZpamlOb2k2YWJJWXBMc0RKV0NTLS1VR1RacHVSWUhQQ2FxZ2JGU1lmZkczckpHZzlvbTdjRGUxQQ?oc=5",
+     "ts": "2026-12-18T17:15:54+00:00"
+    },
+    {
+     "t": "Plenty of Power for Labrador in New Deal says Churchill Falls Negotiator",
+     "s": "",
+     "src": "VOCM",
+     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdjdyTHpDb2FJeEk4cURvbHJHMS1STkpyY0lOTzBEYktrakVQNWtneW92TVdYd1pFM3RUenZpNE5yREJQSzJQNHJlRUJ6OHJjVTBsS2NzdXRzMDVMS1N1R2VybzBSbWN3SEtDRWRnNDZrRnNnWTJWX05leVNBR0hRYmNodjVSRklZbnBCdXd1WDlxMmk2NVUwXzM5ZEdaV0NCZU5z?oc=5",
+     "ts": "2026-12-18T16:57:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "au",
+   "title": "Australia",
+   "items": [
+    {
+     "t": "Labor MPs urge rivals not to play politics with antisemitism royal commission",
+     "s": "",
+     "src": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNXp0THJpS2VjSWg4bmpnX3ZaUmdVR2xBZFhram5mekRZdkFHZV90Sko2MC1YTU5yM1FiLThTaExlNjl5d2R5NUwxSVdsbDQxeVktY2V1REtURDQ3d2gzRlVnc1laTk9fMEpsRjJxNnkzNXVHbldXMW0tWDRQb290clJRQXZoVXp2eWJpQUFvY3dwQ28xaVhSME41WjE0V1d3VTg4VQ?oc=5",
+     "ts": "2026-12-19T01:09:22+00:00"
+    },
+    {
+     "t": "'Terrible for families involved': police say driver crossed to wrong side in fatal crash",
+     "s": "",
+     "src": "The Canberra Times",
+     "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORFA2SzZZRVc1b2VDOG1DaXBrZnFocnlHdkxKbDZjb3NXek9fNVM5UldsM2F2WmlfemJVRDNuYUpOZklGY2VrQW5JcVFIQ1VVLWF5ZnlZTlhDeU1GcXphSHpWZFEwUjJibXloMjZ0ZXFtWDRISU4zYVdwaXhEckJQd09oY3M4ODhoN25jb2JZdVU5b0NBY3ZoM2ctNDFXemlxOWxhRllxQQ?oc=5",
+     "ts": "2026-12-19T02:58:46+00:00"
+    },
+    {
+     "t": "Thousands of handwritten notes, 5500 transcripts, 300 exhibits: What happens next in Jones trial",
+     "s": "",
+     "src": "SMH.com.au",
+     "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMGJNZWRQUTQ5ZUlNQW9vUl8wZU5BV2pJN21oU19sZDhvZVhaX2FNcGVRNEd0SzdURXctMkVXNS1CcFczc0g3bUtzMENEN0FoOGdNNXp6UlBJOEMyZGR6d1BCT1BkQXZNY0I0QW5qZERjVjVxM3QzUTJlcV9RNWNWeHAxVU9PT1NmUno2RVpXQlFOT1ZpeklDWDNEdUpTM21CM1pNVE1xaGUxMDZhRWMxbjNSbTd3bFFzS1I5Sno3WUtnUE1oYTNNOF80NFExcGxLT3JjbVNDcm40LXRDVkZKbXVWVWg?oc=5",
+     "ts": "2026-12-18T22:45:00+00:00"
+    },
+    {
+     "t": "New Victorian Labor leader warns federal government to heed lessons from state election wipe-out",
+     "s": "",
+     "src": "The Guardian",
+     "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNU0ZhVll0U1Q0SW5yNVZHQ3R2VkJhUVZKcDFuZkxxVXY5d2MzUVJORWtQcmtwbnNnaUp6UXB5UGlMZFlZWHo4dldtVXZvcG9JX1hNVVJDazNINmNfNnNRUGpaZnd1dXcxd2FMRi1acFR5REZ2dE9rZWF1dFExSWJsdC1QbEg2RDVBWmxKU3Zhb2kyVU5zSGphQjk5Y0ktdTFvU3VocWpLSG45ZjR6dlljdXJoaDR1TlE3Y3ZJWktqSVlnZHJvYW14Qm5Dc2MzSVJCWWIxQklzM0pIX0ZhVFh0SlFR?oc=5",
+     "ts": "2026-12-18T23:57:00+00:00"
+    },
+    {
+     "t": "Two dead in crash involving caravan in rural Victoria",
+     "s": "",
+     "src": "Nine.com.au",
+     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPU1IyQTNXZzZ0cVRLWF9RUG84SVpCZFZqU05RaTlJZDRpNC11R0JNTG1CSUlXVWFVaFlnLWF4R3YzRVlQX09MdEJpRVpQV1BieFZSODZqX29fVlhVVGJVR2lmOG9FQnFDVnlVUlpRTGtrSjVDNHdNcTJfT3Fyc05KVklrUHo4bzJDVlpIRl9yX0tpMDJIaC1OVDR6cHJlZw?oc=5",
+     "ts": "2026-12-19T04:39:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "saudi",
+   "title": "Saudi Arabia",
+   "items": [
+    {
+     "t": "Saudi Arabia confirms G20 presidency, looks to build on 2020 legacy",
+     "s": "",
+     "src": "The Arab Weekly",
+     "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN2g1WDQwLVBlamNvTkh2N2lxZ2J0M1dMcGNqNldTd192dTV1ZmVPV2VRdU9HcHdXdXpQU19BQkxISDBYeDhlOVNnV20xUVYzUlREbkhjLXNBWjhpSjN2WFlyazB1ZHJoWTRfa0NqcEJwQ19NT2FWV3NqUWt0cUw2SlplM3ZOUW9nb2JQX1RsZw?oc=5",
+     "ts": "2026-12-19T03:42:30+00:00"
+    },
+    {
+     "t": "Pakistan, Saudi Arabia discuss skilled workforce opportunities under Vision 2030, Gulf free trade deal",
+     "s": "",
+     "src": "Arab News PK",
+     "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTUNialNPTThqalViNG41ZFJjVTZIZU9uRm1iWWVVUlMxdTdVR2R2TEs4YmVlUGVKVHdnVHVXUDJtVDBfaXNQaTJ1LWFOODdTdlZiNnYwb051SXJHVzZyelJ0UF9UZXhsVkxkQ0JDcC0xeEpGLWRyZ1dJSHpENXZ4NDJEUzA3c0VxUUU0QUotNUU2NjdnS3B1d2x5NUpFQXd2R0k3akw0SlBHY3NDc1NvVkJZMDRRU0xsaWlVazZacENPZzRHcjdMQ0pCZjhVRlJLcEpDa2hEb2o?oc=5",
+     "ts": "2026-12-18T22:03:00+00:00"
+    },
+    {
+     "t": "Can Saudi still lure $100 billion a year? Iran war and Houthi attacks shake Vision 2030",
+     "s": "",
+     "src": "The Financial Express",
+     "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdDFMeG5kMmFKcVZzNFFaX21MZUlwaXVmeEw1QUN1bDNaR0xaQ3A5OC1FYWdKeVdHdFF5THRnVGNOY0JTcXQ2MG04RWZIaGtCaHRvOVo0dHdrUF85MDdfMUNTdzNOVkFTTlliY2hoVDY0VW9OdGFNbGZDZWpQWDduTlZvSGRzM1pIOG1WNTJWWU00MnZUUVh3X0pTbGFYWDJWOXZPQ3hkbVlSNWJyalhIXzU0LWNaMFZvUnlEV0ttMzA5VFowcHk2VVNUbVFqSXpSZjU4VtIB2wFBVV95cUxPd1Q5YS1sVzRVZ2NPalNMNjJqa3U5LVNqZGZqZ25NMjU3alJIMmlIdnBQcnhrbzJHWEpRNWg0QUgzM3lWVnJKWGxudEtMSHlMMjFuRXhjLUhVOEQ1VHJrX3ZJMlR6VldpZ3djeDhBcDNZbFRqa2NiQko1bUxKT05qYUUzdUU0VDFhMHJUa0hrREFLLUlTTG44NXVzQVR0RkpoNFBBVzJOUjJfRGFrU0hSeUdBbnpjc2YtR0RVZFJsWGhLeDZ2QmxITWRtQXR6ZUxuSnZfN210NlRaa0k?oc=5",
+     "ts": "2026-12-18T16:41:38+00:00"
+    },
+    {
+     "t": "Houthi Attacks Raise New Concerns Over Saudi Arabia’s Economy and Investment Climate",
+     "s": "",
+     "src": "Modern Diplomacy",
+     "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY1JlMVB6VndPOFJRZEhuMmNDY3BLdVloUDhTaHBYOXluWGRySURES2VFVzd1NVdReFBFOXZDYTA1eXZKMV9aQnF5SEZMaUVYR3ZxZzFGQk1PYjNjXzVCZ05ZTm9xclZvUF9UZlhwVmFqVFp0QVFvUHZldU83RzN3c2xQU1hXc0ZzZXZiamRKMFZ2SFJYcDVnc0k0cFVEb05EUllhSl8wa0RCX2dtYjR1WlRFQWNXamp5TXUzQ090OA?oc=5",
+     "ts": "2026-12-18T11:20:52+00:00"
+    },
+    {
+     "t": "Saudi Arabia Expands Outpatient Surgery to Ease Hospital Strain",
+     "s": "",
+     "src": "Newsweek",
+     "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ0tfTE9VT2V4UUpiTVBoV2xTV0R3cm1BV3BQRm5BOE4yR2JvdEo5MmQ2Mmg4M2Jock5OUkNublpUYVlZMVJFOTNWZmc3dFRLaHRZd1pKT2V3NXJucDI4dXpWc1NDdGtBd2Zla1p0a2FMV2duaTFPMjk0VXBvSnhzVTVud2Jsd1hpT0QzcEhQNGhUWE45?oc=5",
+     "ts": "2026-12-18T12:21:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "pk",
+   "title": "Pakistan",
+   "items": [
+    {
+     "t": "Pakistan agrees to five new IMF benchmarks",
+     "s": "",
+     "src": "Dawn",
+     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9COWhXUUlHN21rd1lINWhSVFBnLWdVQ29DeFhmQVl3OXNUZ3M1djUwQkx3ZVp2djhYLWtCeFNLNkhkM1VDOVNVYw?oc=5",
+     "ts": "2026-12-19T01:50:39+00:00"
+    },
+    {
+     "t": "Tariq Fazal says debate on new provinces will not enter Parliament at this stage",
+     "s": "",
+     "src": "The Express Tribune",
+     "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPd2U0Z0pTWG5qakVQeE5SQUROZDJLSmFvM3VmOGdYSTRKbXVsdW5Xb3g3aUVtOEYzdl9rUEZwMUVReFBmQ0ppVWl6eFllZVJIbDhHejVJVmt6bzc0bTNkdXAyUHlnTHFPZWtfT194UzNuT19IXzJCQW9aeGRKcURIWlI1d25WeF9wMHVRVXpMekFtODlEdVZVZGQ3X2JxN0NsRThoUFZWX184QlB5Vm5pQTcwRlEzalM1WmNROHh4cnNKYlRk?oc=5",
+     "ts": "2026-12-18T23:33:18+00:00"
+    },
+    {
+     "t": "‘Shehbaz’s visit to Russia given fresh impetus to economic cooperation’",
+     "s": "",
+     "src": "Business Recorder",
+     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4wdzU2Z0Z1UVlQbzVjYU5MQjZ6Y2NqV3dKOXQ5UzR1c3VzQmxVWDR0Slg2Qmhua1RYUkJ2NzBoUUl5dTl0SGE1UzBpbUwxV1c30gFWQVVfeXFMT2I1S3ZLNm4xVzVkVWR4TU5Zb2NxY1FLdUF2NXk4RUoyTTFVV3Z6Wm1PYnJLX3VWWnVvOW43SjJHNzNDUmtXNC1YV0FnNUVZYWFMSU15d3c?oc=5",
+     "ts": "2026-12-18T02:09:09+00:00"
+    },
+    {
+     "t": "CDF expresses full confidence in Armed Forces' capability to safeguard country",
+     "s": "",
+     "src": "RADIO PAKISTAN",
+     "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUFlPRmJXbkdnT2FjbzluOS1IN0VFQTFOSjJKdHdkcVJMRVEtYXMyMWxLd3JxSEUtNzctMGNZUm96Q1Z6c2M3MVN4X05MU2hOUFB4VjJwU3hLdV8wRE5WTzdxeE1jcFFGaFNTLVVheHMzQlFXb094MlpXeVpkZWNFZ1pPZVN5d3U1Tkc0UHFDR05nRlVLbzNqZGdwUXcwc1VTeUxGaVh3OWRQRHhtWV9HUGFMOA?oc=5",
+     "ts": "2026-12-18T09:26:49+00:00"
+    },
+    {
+     "t": "Pakistan, ADB sign $750m reform loans",
+     "s": "",
+     "src": "Investify",
+     "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYkhBa0RjSVdZczZvLXJJWGdDanpheDY4NmN5ckUwRXlTQ095ZnplbzFQam83TzNKU0JibHcxcUhsRkhFUmxJaGJvRklWUFcyVWdHUmxpVVlpS0ItZEZnOThnT2NZTzlIdGFieDRLTWV1WUxYS3JUYkZHejV6NTVUT3A4cUM?oc=5",
+     "ts": "2026-12-19T02:29:17+00:00"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "World",
+   "items": [
+    {
+     "t": "Burnham denies rift with King Charles III over plan to replace House of Lords",
+     "s": "",
+     "src": "AP News",
+     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVFJRbTZSN0RmVEJzOV9PQ25La0R2enRkMGpZWEdIazU3SWpXaXNqd0ptaXJvdldvMTVNVl9BQTdQMGhDMF83bGpHbVRzZkFFczczZjRDYzFQZDZWZXBOSW5ZQTMtUDhhXzlXazhlYmcxMVk0aGcwWDNkek5QbFYwQjhCOXJiUC11NGI3X01YUmpIeFpVSlljRWlUUVlFbEdFRlJ4YWliLVk?oc=5",
+     "ts": "2026-12-18T16:17:00+00:00"
+    },
+    {
+     "t": "Japan approves sweeping overhaul of its security policy",
+     "s": "",
+     "src": "The Japan Times",
+     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV3FrYV9ScnJoOFk5ZGVRTHpIajU4bWJBM3QxS05EMUNnN01qZDZSWXJOQjhqbll0dmM0c2RGbGt4dFFSUlJUaEdlUzhsa2FicUFuSWd5b2d3a0xPYzZod241MzlvM0ZGX0FMUWZVVGx2eDZKenY5VFUyU3BGOGtBbmdKNmM4QVZQUWZBeEJSX0tNU0x6Y29OenN1ZGhJWDVjQl9Bcw?oc=5",
+     "ts": "2026-12-19T01:23:40+00:00"
+    },
+    {
+     "t": "Magnitude 7.2 earthquake strikes off northern Japan",
+     "s": "",
+     "src": "Euronews.com",
+     "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWllVSVp4RkNZRzE4cnozU1VNelVEZldlYkJvRkY4bnJVdTBQbUxiam8zd0w0SWFvdEozNThVbmdScnN2UmhBalN3YVFVWkJFR1Y0VG9MTnM0YXRUOWZpdXdiOTQ2MWNvblB5bjdHNXFoTXR1czc5eGNFWEJqY1hMSWpzMFMzYXVJVG1SemJ4WQ?oc=5",
+     "ts": "2026-12-18T14:50:55+00:00"
+    },
+    {
+     "t": "Eight nations call for end to attacks on commercial shipping after talks in Berlin",
+     "s": "",
+     "src": "Reuters",
+     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0tkWDgwcWFjV29qMDIyclZCM0RhQWt4MEZuV2lRZGxrOUp5YmlwYndPVWswaV9lUGl3Njc2U3NCTUZENTVvdXdad1FkQzYtZ1BITWhuLUZHd01FOWx6VFZTQ1BxYjkxSVlQazA4VERORExLNE01T0t6M0NhSnVCcUtVQ0I4a1BVYW5KS2tZSFNRWElreGhKRnoyeU1tV21RTjlhWDRR?oc=5",
+     "ts": "2026-12-18T17:33:43+00:00"
+    },
+    {
+     "t": "Inquiry Doesn't Blame Attack at Bondi on Intelligence Failures",
+     "s": "",
+     "src": "Newser",
+     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPajVOT3Y4Q3JiVS1CU0FfVjNaMU53bGlzWGRRRnAxcmRjeTlWZVlqVkxlWktoVVFZX1hHc294ZzNmWDZEWFdHTGhLdTRrTGRrOEtlSWxTcGpNcEhnRXdEaGpfOUYwYXl6b19HZFhzNVBxT0hhdXlkT19RUUYtRWwyMzJscGVUcEdxcWdXN1FocUhGMmlydlUyS1QtRlZGYm5ISENJ?oc=5",
+     "ts": "2026-12-18T00:54:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "uaeindia",
+   "title": "UAE–India",
+   "items": [
+    {
+     "t": "US sanctions Indian firms and companies in six other countries over Iran oil trade",
+     "s": "",
+     "src": "Kalinga TV",
+     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVk5LNkpvaTBvYmxHTUMxUGNJSmtmWEVQQTFuWVMydE56Znc0T1l4Qm04bmItY2NNTTdZYU5wX3YxdmZfRVhNaE0xZl9kdmFHN0tiRDVBZ0tRbEFMWW15TE5xYjhaY0xucFdKVDAzX3VWUnRFR1RmRGlRQ09JOE9zS2RIZTM4bnFlTkVuQ0NoTEZfZDJ4VEwzNEMzS2pBVXJMSC1IUDhQV05pcko3dVhiTQ?oc=5",
+     "ts": "2026-12-19T05:22:38+00:00"
+    },
+    {
+     "t": "Thailand–UAE Trade Pact Opens Middle East Gateway as Competition Heats Up",
+     "s": "",
+     "src": "Nation Thailand",
+     "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96MmpxSzVjLWhaZy1QbUdmTC1FVWJtOER4LWtmNFZWUHhFRG0wWjhDT1k3OGVsa3Z1UzBHSzJScVJDOVdhUEstQ005bTBnXzBFS0RUbUkzdVh6WlZIcG8wZ25ZUkFLUlk?oc=5",
+     "ts": "2026-12-19T05:12:28+00:00"
+    },
+    {
+     "t": "US sanctions India-based firms over Iranian oil trade in major sweep across 7 countries",
+     "s": "",
+     "src": "Moneycontrol.com",
+     "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMXNzcDR0MXc4MERWckI2VW5kZ1Jjb0VrNmdXejN3R0NQcDU2OG1FYWszZ1M5WXczcDZmb2U0SzE1Tk5uU3dFREE0RjY0b01NaFBOb2FpNXlvaU96ZzRvZnFXR0RyQUM4WXNLMWwzakF1akRmQ3Z4MTgzOHB2b3Z3d0pVaDVvcHJrLV8ySXA1VnNrWHREUktadWQtUmxpTWliZVFvc21mU1BjckdoMHBjUmxUWGl0cVFZOXBqOXA4cGI4R0F6b3AtNHJIelZTX1pYb25iNDV3X1HSAd4BQVVfeXFMUER3QzN1ZS1WYXRna0xnanI4UjdJNU5oZXBoaVRVWnhoZndWS2R1bEpwX0NhcHk0QTJ3TmlCRWFaeDR2dnFVTzZkanFEN2lxM0Q2UUNiM1VlYnFUWlo5Y3VPLVhBZ21MX3FyRjI4NW9ZT2U2ZHpWRVc5V0tVdWk5UlhWbGltcGZSVnpOcmJOZTdGdWRKQU9DR2N6V3g5ck41SmhHT3NXSTFva3oxRDc1SFJ2MFZPcS0xbktVQklNYjMxWmhxOGxhR05aSzZTNXMyYUpSRExoM0x1UGd0LU1B?oc=5",
+     "ts": "2026-12-19T04:28:37+00:00"
+    }
+   ]
+  }
+ ]
+}
