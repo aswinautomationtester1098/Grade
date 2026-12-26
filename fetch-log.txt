@@ -1,0 +1,97 @@
+[qablogs] feed failed: https://www.softwaretestinghelp.com/feed/: not well-formed (invalid token): line 1, column 61
+[qa] feed returned 14
+[qa] feed returned 15
+[qa] feed returned 1
+[qa] relevance filter kept 11 of 30
+[qa] 6 items
+[qablogs] feed returned 25
+[qablogs] feed returned 15
+[qablogs] feed returned 10
+[qablogs] feed returned 10
+[qablogs] feed returned 30
+[qablogs] 5 items
+[tools] feed returned 10
+[tools] feed returned 10
+[tools] feed returned 10
+[tools] feed returned 10
+[tools] feed returned 10
+[tools] feed returned 10
+[tools] feed returned 10
+[tools] feed returned 10
+[tools] feed returned 10
+[tools] 3 items
+[tech] feed returned 70
+[tech] 5 items
+[uae] feed returned 0
+[uae] feed returned 51
+[uae] 5 items
+[india] feed returned 64
+[india] feed returned 100
+[india] 5 items
+[f_dev] feed returned 100
+[f_dev] feed returned 43
+[f_dev] 6 items
+[f_data] feed returned 100
+[f_data] feed returned 100
+[f_data] 6 items
+[f_product] feed returned 69
+[f_product] 6 items
+[f_design] feed returned 65
+[f_design] 6 items
+[f_marketing] feed returned 100
+[f_marketing] 6 items
+[f_voices] feed returned 30
+[f_voices] feed returned 40
+[f_voices] feed returned 20
+[f_voices] feed returned 10
+[f_voices] feed returned 12
+[f_voices] 10 items
+[us] feed returned 70
+[us] feed returned 58
+[us] 5 items
+[uk] feed returned 70
+[uk] feed returned 56
+[uk] 5 items
+[ca] feed returned 70
+[ca] feed returned 48
+[ca] 5 items
+[au] feed returned 70
+[au] feed returned 48
+[au] 5 items
+[saudi] feed returned 0
+[saudi] feed returned 57
+[saudi] 5 items
+[pk] feed returned 50
+[pk] feed returned 68
+[pk] 5 items
+[world] feed returned 70
+[world] 5 items
+[uaeindia] feed returned 41
+[uaeindia] 3 items
+Wrote 107 items for 2026-12-26
+jobicy machine learning failed: URL can't contain control characters. '/api/v2/remote-jobs?count=50&tag=machine learning' (found at least ' ')
+jobicy project manager failed: URL can't contain control characters. '/api/v2/remote-jobs?count=50&tag=project manager' (found at least ' ')
+jooble: skipped (add the free JOOBLE_API_KEY secret for UAE office jobs)
+jooble: kept 0 | dropped {'no field': 0, 'not software': 0, 'intern': 0, 'too old': 0, 'duplicate': 0}
+remotive raw: 204
+remotive: kept 5 | dropped {'no field': 6, 'not software': 0, 'intern': 0, 'too old': 1, 'duplicate': 0}
+himalayas raw: 220
+himalayas: kept 121 | dropped {'no field': 19, 'not software': 4, 'intern': 2, 'too old': 68, 'duplicate': 6}
+jobicy raw: 350
+jobicy: kept 185 | dropped {'no field': 164, 'not software': 0, 'intern': 1, 'too old': 0, 'duplicate': 0}
+arbeitnow raw: 1497
+arbeitnow: kept 517 | dropped {'no field': 894, 'not software': 2, 'intern': 22, 'too old': 0, 'duplicate': 62}
+remoteok raw: 100
+remoteok: kept 44 | dropped {'no field': 55, 'not software': 0, 'intern': 0, 'too old': 0, 'duplicate': 1}
+workingnomads raw: 36
+workingnomads: kept 25 | dropped {'no field': 10, 'not software': 0, 'intern': 0, 'too old': 0, 'duplicate': 1}
+weworkremotely raw: 100
+weworkremotely: kept 42 | dropped {'no field': 42, 'not software': 0, 'intern': 0, 'too old': 11, 'duplicate': 5}
+field qa: 84 jobs
+field dev: 150 jobs
+field data: 109 jobs
+field product: 113 jobs
+field design: 66 jobs
+field marketing: 120 jobs
+Wrote 642 jobs
+companies: 398 written, 98 with summary, 208 with news
